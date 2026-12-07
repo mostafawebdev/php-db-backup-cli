@@ -1,0 +1,4 @@
+vendor/
+*.log
+backups/
+.DS_Store

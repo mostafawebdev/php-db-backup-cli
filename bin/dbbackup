@@ -1,0 +1,10 @@
+#!/usr/bin/env php
+<?php
+/**
+ * dbbackup: dump a MySQL database, compress it, verify it, rotate old copies and
+ * push the result to S3-compatible storage.
+ */
+
+require __DIR__ . '/../src/bootstrap.php';
+
+exit( Dumpkit\Cli::run( array_slice( $argv, 1 ) ) );
